@@ -1,0 +1,172 @@
+bath <= 0.500
+  size <= 2.500
+    total_sqft <= 248.500
+      total_sqft <= 174.500
+        availability <= 42.500
+          location <= 715.500
+            Leaf(value=41.010, samples=205)
+          else: # location > 715.500
+            Leaf(value=48.859, samples=60)
+        else: # availability > 42.500
+          availability <= 77.500
+            Leaf(value=63.142, samples=47)
+          else: # availability > 77.500
+            Leaf(value=50.476, samples=1157)
+      else: # total_sqft > 174.500
+        location <= 227.500
+          size <= 0.500
+            Leaf(value=61.532, samples=102)
+          else: # size > 0.500
+            Leaf(value=91.678, samples=9)
+        else: # location > 227.500
+          location <= 421.500
+            Leaf(value=49.415, samples=132)
+          else: # location > 421.500
+            Leaf(value=58.180, samples=668)
+    else: # total_sqft > 248.500
+      total_sqft <= 1715.500
+        total_sqft <= 782.000
+          total_sqft <= 541.500
+            Leaf(value=69.290, samples=1717)
+          else: # total_sqft > 541.500
+            Leaf(value=90.050, samples=382)
+        else: # total_sqft > 782.000
+          total_sqft <= 1598.500
+            Leaf(value=136.207, samples=106)
+          else: # total_sqft > 1598.500
+            Leaf(value=509.500, samples=2)
+      else: # total_sqft > 1715.500
+        size <= 0.500
+          total_sqft <= 2005.500
+            Leaf(value=36.629, samples=222)
+          else: # total_sqft > 2005.500
+            Leaf(value=45.468, samples=426)
+        else: # size > 0.500
+          size <= 1.500
+            Leaf(value=91.740, samples=16)
+          else: # size > 1.500
+            Leaf(value=42.647, samples=18)
+  else: # size > 2.500
+    size <= 4.000
+      total_sqft <= 1454.500
+        area_type <= 1.500
+          Leaf(value=57.500, samples=2)
+        else: # area_type > 1.500
+          total_sqft <= 1075.000
+            Leaf(value=151.898, samples=4)
+          else: # total_sqft > 1075.000
+            Leaf(value=211.300, samples=5)
+      else: # total_sqft > 1454.500
+        total_sqft <= 1638.500
+          total_sqft <= 1544.500
+            Leaf(value=322.125, samples=4)
+          else: # total_sqft > 1544.500
+            Leaf(value=451.333, samples=3)
+        else: # total_sqft > 1638.500
+          Leaf(value=152.500, samples=2)
+    else: # size > 4.000
+      size <= 11.000
+        total_sqft <= 1580.000
+          total_sqft <= 748.000
+            Leaf(value=91.014, samples=178)
+          else: # total_sqft > 748.000
+            Leaf(value=192.039, samples=38)
+        else: # total_sqft > 1580.000
+          area_type <= 2.500
+            Leaf(value=68.439, samples=77)
+          else: # area_type > 2.500
+            Leaf(value=32.064, samples=17)
+      else: # size > 11.000
+        total_sqft <= 1327.500
+          Leaf(value=224.333, samples=3)
+        else: # total_sqft > 1327.500
+          Leaf(value=425.500, samples=3)
+else: # bath > 0.500
+  total_sqft <= 1121.000
+    size <= 8.500
+      size <= 1.500
+        size <= 0.500
+          total_sqft <= 771.500
+            Leaf(value=77.611, samples=44)
+          else: # total_sqft > 771.500
+            Leaf(value=267.667, samples=3)
+        else: # size > 0.500
+          total_sqft <= 87.000
+            Leaf(value=376.500, samples=14)
+          else: # total_sqft > 87.000
+            Leaf(value=178.936, samples=223)
+      else: # size > 1.500
+        total_sqft <= 788.500
+          size <= 2.500
+            Leaf(value=83.806, samples=1153)
+          else: # size > 2.500
+            Leaf(value=129.672, samples=267)
+        else: # total_sqft > 788.500
+          total_sqft <= 1018.000
+            Leaf(value=121.507, samples=759)
+          else: # total_sqft > 1018.000
+            Leaf(value=152.904, samples=210)
+    else: # size > 8.500
+      location <= 1263.000
+        area_type <= 2.500
+          area_type <= 1.000
+            Leaf(value=112.712, samples=26)
+          else: # area_type > 1.000
+            Leaf(value=176.968, samples=219)
+        else: # area_type > 2.500
+          availability <= 61.000
+            Leaf(value=1508.333, samples=3)
+          else: # availability > 61.000
+            Leaf(value=275.500, samples=14)
+      else: # location > 1263.000
+        Serial_No <= 9978.000
+          Leaf(value=1925.000, samples=2)
+        else: # Serial_No > 9978.000
+          Leaf(value=180.667, samples=3)
+  else: # total_sqft > 1121.000
+    bath <= 4.500
+      total_sqft <= 1384.000
+        area_type <= 1.500
+          location <= 707.500
+            Leaf(value=153.448, samples=67)
+          else: # location > 707.500
+            Leaf(value=214.789, samples=57)
+        else: # area_type > 1.500
+          area_type <= 2.500
+            Leaf(value=318.658, samples=184)
+          else: # area_type > 2.500
+            Leaf(value=224.145, samples=327)
+      else: # total_sqft > 1384.000
+        Serial_No <= 13188.500
+          total_sqft <= 1782.500
+            Leaf(value=364.821, samples=559)
+          else: # total_sqft > 1782.500
+            Leaf(value=216.069, samples=238)
+        else: # Serial_No > 13188.500
+          Serial_No <= 13202.500
+            Leaf(value=2700.000, samples=2)
+          else: # Serial_No > 13202.500
+            Leaf(value=330.833, samples=6)
+    else: # bath > 4.500
+      size <= 11.500
+        bath <= 5.500
+          total_sqft <= 1243.000
+            Leaf(value=400.000, samples=2)
+          else: # total_sqft > 1243.000
+            Leaf(value=38.477, samples=556)
+        else: # bath > 5.500
+          size <= 2.500
+            Leaf(value=1043.333, samples=3)
+          else: # size > 2.500
+            Leaf(value=194.912, samples=57)
+      else: # size > 11.500
+        total_sqft <= 1823.500
+          area_type <= 0.500
+            Leaf(value=199.100, samples=10)
+          else: # area_type > 0.500
+            Leaf(value=386.800, samples=30)
+        else: # total_sqft > 1823.500
+          Serial_No <= 3340.500
+            Leaf(value=211.500, samples=4)
+          else: # Serial_No > 3340.500
+            Leaf(value=1565.750, samples=8)
